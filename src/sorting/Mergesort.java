@@ -13,7 +13,7 @@ public class Mergesort {
     public static void divide(int[] a, int li, int hi) {
         if (li < hi) {
             int mid = li + (hi - li) / 2; 
-            System.out.println(mid);
+            
             divide(a, li, mid);
             divide(a, mid + 1, hi);
             merge(a, li, mid, hi);
