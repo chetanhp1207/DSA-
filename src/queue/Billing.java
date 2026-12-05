@@ -13,7 +13,7 @@ class Order{
 	}
 }
 class Restaurant{
-	Queue<Order> q = new LinkedList();
+	Queue<Order> q = new LinkedList<>();
 	void placeorder(Order o) {
 		q.add(o);
 		System.out.println("the order"+o.oid+"is placed");
@@ -68,3 +68,33 @@ public class Billing {
 	}
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
