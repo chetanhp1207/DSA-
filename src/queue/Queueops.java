@@ -4,6 +4,7 @@ public class Queueops
 {
 	int[] quene;
 	int top,boq;
+	private int v;
 	Queueops(int size){
 		quene=new int[size];
 		top=boq=-1;
@@ -34,7 +35,7 @@ public class Queueops
 		if(IsEmpty()) {
 			System.out.println("quene is empty");
 		}else {
-			int v= quene[boq];
+			setV(quene[boq]);
 			boq++;
 			System.out.println("elemet deleted");
 		}
@@ -58,5 +59,13 @@ public static void main(String[] args) {
 	p.enquene(90);p.enquene(20);p.enquene(90);p.enquene(88);p.enquene(23);p.enquene(45);
 	p.peek();
 	p.dequene();p.peek();p.dequene();p.peek();
+}
+
+public int getV() {
+	return v;
+}
+
+public void setV(int v) {
+	this.v = v;
 }
 }
