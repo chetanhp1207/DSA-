@@ -1,5 +1,7 @@
 package treeandgraphs;
 
+import java.util.LinkedList;
+import java.util.Queue;
 
 class Node{
 	int data;
@@ -34,6 +36,22 @@ class Traversal{
 		postorder(root.right);
 		System.out.print(root.data+" ");
 	}
+	
+	public void levelorder(Node root) {
+		if(root==null)
+			return ;
+		Queue<Node> q=new LinkedList<Node>();
+		q.add(root);
+		while(!q.isEmpty()) {
+			Node c=q.poll();
+			System.out.print(c.data+" ");
+			
+			if(c.left!=null)
+				q.add(c.left);
+			if(c.right!=null)
+				q.add(c.right);
+		}
+	}
 }
 public class BinaryTree {
 public static void main(String[] args) {
@@ -52,5 +70,7 @@ public static void main(String[] args) {
 	t.inorder(r);
 	System.out.println("\nPost order traversal");
 	t.postorder(r);
+	System.out.println("\nLevel order traversal");
+	t.levelorder(r);
 }
 }
